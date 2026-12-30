@@ -201,10 +201,15 @@
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-informational?logo=instagram&style=social)](https://www.instagram.com/nirajan.dhungel19/)
+[![Website](https://img.shields.io/badge/Website-nirajandhungel.com.np-informational?logo=googlechrome&style=social)](https://nirajandhungel.com.np/)
+[![Blog](https://img.shields.io/badge/Blog-Read-informational?logo=rss&style=social)](https://nirajandhungel.com.np/blog)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-informational?logo=instagram&style=social)](https://www.instagram.com/nirajandhungel.exe)
 [![Facebook](https://img.shields.io/badge/Facebook-Connect-informational?logo=facebook&style=social)](https://www.facebook.com/subash.dhungel.712/)
 [![X](https://img.shields.io/badge/X-Follow-informational?logo=x&style=social)](https://x.com/SubashDhungel18)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-informational?logo=linkedin&style=social)](https://www.linkedin.com/in/nirajan-dhungel/)
+[![Medium](https://img.shields.io/badge/Medium-Follow-informational?logo=medium&style=social)](https://medium.com/@nirajandhungel)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-informational?logo=youtube&style=social)](https://www.youtube.com/@nirajan.dhungel)
+[![TikTok](https://img.shields.io/badge/TikTok-Follow-informational?logo=tiktok&style=social)](https://www.tiktok.com/@nirajandhungel.exe)
 
 
 **Visitors** 
