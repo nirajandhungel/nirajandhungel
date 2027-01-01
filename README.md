@@ -54,7 +54,7 @@ I'm Co-Founder, CTO and Lead Software Engineer at **Lingo Tech Pvt. Ltd.** I lea
 - [vps-security-hardening](https://github.com/nirajandhungel/vps-security-hardening): how I lock down a VPS
 - [minio-s3](https://github.com/nirajandhungel/minio-s3): local S3-compatible storage for development, a drop-in for AWS S3 or Cloudflare R2
 - [linux-swap-memory](https://github.com/nirajandhungel/linux-swap-memory): configuring swap and swappiness on Linux
-- [dungeon-escape-client](https://github.com/nirajandhungel/dungeon-escape-client) and [server](https://github.com/nirajandhungel/dungeon-escape-server): a multiplayer browser game
+- [dungeon-escape-client](https://github.com/nirajandhungel/dungeon-escape-client) and [server](https://github.com/nirajandhungel/dungeon-escape-server): a 3D browser game in React and three.js
 - [recipe-nest](https://github.com/nirajandhungel/recipe-nest): a full-stack recipe platform with React, Node.js and WebSockets
 
 ---
